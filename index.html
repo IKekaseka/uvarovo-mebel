@@ -152,8 +152,9 @@
 
     .cta-box {
       background: var(--dark); color: #fff; border-radius: 20px; padding: 48px;
-      display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap;
+      display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 36px;
     }
+    .cta-box .btns { display: grid; grid-template-columns: repeat(2, minmax(170px, auto)); gap: 12px; }
     .cta-box h2 { font-size: 32px; font-weight: 800; margin-bottom: 8px; }
     .cta-box p { color: #c9c3ba; margin-bottom: 20px; }
     .phones { display: flex; gap: 28px; flex-wrap: wrap; }
@@ -162,7 +163,8 @@
 
     footer { padding: 28px 0 96px; text-align: center; color: var(--muted); font-size: 13px; }
     @media (max-width: 960px) {
-      .hero-grid, .ba-grid, .srv-grid, .hero-meta { grid-template-columns: 1fr; }
+      .hero-grid, .ba-grid, .srv-grid, .hero-meta, .cta-box { grid-template-columns: 1fr; }
+      .cta-box .btns { grid-template-columns: 1fr; }
       nav { display: none; }
       .cta-box { padding: 32px 24px; }
     }
